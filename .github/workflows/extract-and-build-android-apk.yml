@@ -13,7 +13,7 @@ jobs:
 
       - name: Find and extract project ZIP
         run: |
-          ZIP="portugu-s-com-metin-dec-15-2026-2-50-50-pm.zip"
+          ZIP="Portuguêse_com_metin"
 
           if [ -z "$ZIP" ]; then
             echo "No ZIP file found in the repository root."
